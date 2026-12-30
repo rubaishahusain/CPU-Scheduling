@@ -1,0 +1,9 @@
+# Compiled program
+*.exe
+*.out
+cpu_scheduling
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
